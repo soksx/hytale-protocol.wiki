@@ -1,0 +1,167 @@
+# Entities Packets
+
+**Version:** 2026.01.15-c04fdfe10
+
+This category contains 7 packet(s).
+
+## Packet Index
+
+| ID | Name | Compressed | Max Size |
+|----|------|------------|----------|
+| `0xA0` | [SetEntitySeed](#setentityseed) | No | 4 bytes |
+| `0xA1` | [EntityUpdates](#entityupdates) | Yes | 1.7 GB |
+| `0xA2` | [PlayAnimation](#playanimation) | No | 32.8 MB |
+| `0xA3` | [ChangeVelocity](#changevelocity) | No | 35 bytes |
+| `0xA4` | [ApplyKnockback](#applyknockback) | No | 38 bytes |
+| `0xA5` | [SpawnModelParticles](#spawnmodelparticles) | No | 1.7 GB |
+| `0xA6` | [MountMovement](#mountmovement) | No | 59 bytes |
+
+---
+
+## SetEntitySeed
+
+| Property | Value |
+|----------|-------|
+| Packet ID | `0xA0` (160) |
+| Compressed | No |
+| Fixed Block Size | 4 bytes |
+| Variable Field Count | 0 |
+| Max Size | 4 bytes |
+
+### Fields
+
+| Name | Type | Nullable | Max Length |
+|------|------|----------|------------|
+| `entitySeed` | `int` | No | - |
+
+---
+
+## EntityUpdates
+
+| Property | Value |
+|----------|-------|
+| Packet ID | `0xA1` (161) |
+| Compressed | Yes |
+| Fixed Block Size | 1 bytes |
+| Variable Field Count | 2 |
+| Max Size | 1.7 GB |
+| Nullable Bit Field | 1 byte(s) |
+
+### Fields
+
+| Name | Type | Nullable | Max Length |
+|------|------|----------|------------|
+| `removed` | `int[]` | Yes | 4096000 |
+| `updates` | `EntityUpdate[]` | Yes | 4096000 |
+
+---
+
+## PlayAnimation
+
+| Property | Value |
+|----------|-------|
+| Packet ID | `0xA2` (162) |
+| Compressed | No |
+| Fixed Block Size | 6 bytes |
+| Variable Field Count | 2 |
+| Max Size | 32.8 MB |
+| Nullable Bit Field | 1 byte(s) |
+
+### Fields
+
+| Name | Type | Nullable | Max Length |
+|------|------|----------|------------|
+| `entityId` | `int` | No | - |
+| `itemAnimationsId` | `String` | Yes | 4096000 |
+| `animationId` | `String` | Yes | 4096000 |
+| `slot` | `AnimationSlot` | No | - |
+
+---
+
+## ChangeVelocity
+
+| Property | Value |
+|----------|-------|
+| Packet ID | `0xA3` (163) |
+| Compressed | No |
+| Fixed Block Size | 35 bytes |
+| Variable Field Count | 0 |
+| Max Size | 35 bytes |
+| Nullable Bit Field | 1 byte(s) |
+
+### Fields
+
+| Name | Type | Nullable | Max Length |
+|------|------|----------|------------|
+| `x` | `float` | No | - |
+| `y` | `float` | No | - |
+| `z` | `float` | No | - |
+| `changeType` | `ChangeVelocityType` | No | - |
+| `config` | `VelocityConfig` | Yes | - |
+
+---
+
+## ApplyKnockback
+
+| Property | Value |
+|----------|-------|
+| Packet ID | `0xA4` (164) |
+| Compressed | No |
+| Fixed Block Size | 38 bytes |
+| Variable Field Count | 0 |
+| Max Size | 38 bytes |
+| Nullable Bit Field | 1 byte(s) |
+
+### Fields
+
+| Name | Type | Nullable | Max Length |
+|------|------|----------|------------|
+| `hitPosition` | `Position` | Yes | - |
+| `x` | `float` | No | - |
+| `y` | `float` | No | - |
+| `z` | `float` | No | - |
+| `changeType` | `ChangeVelocityType` | No | - |
+
+---
+
+## SpawnModelParticles
+
+| Property | Value |
+|----------|-------|
+| Packet ID | `0xA5` (165) |
+| Compressed | No |
+| Fixed Block Size | 5 bytes |
+| Variable Field Count | 1 |
+| Max Size | 1.7 GB |
+| Nullable Bit Field | 1 byte(s) |
+
+### Fields
+
+| Name | Type | Nullable | Max Length |
+|------|------|----------|------------|
+| `entityId` | `int` | No | - |
+| `modelParticles` | `ModelParticle[]` | Yes | 4096000 |
+
+---
+
+## MountMovement
+
+| Property | Value |
+|----------|-------|
+| Packet ID | `0xA6` (166) |
+| Compressed | No |
+| Fixed Block Size | 59 bytes |
+| Variable Field Count | 0 |
+| Max Size | 59 bytes |
+| Nullable Bit Field | 1 byte(s) |
+
+### Fields
+
+| Name | Type | Nullable | Max Length |
+|------|------|----------|------------|
+| `absolutePosition` | `Position` | Yes | - |
+| `bodyOrientation` | `Direction` | Yes | - |
+| `movementStates` | `MovementStates` | Yes | - |
+
+---
+[Back to Home](Version-2026.01.15-c04fdfe10-Home)
