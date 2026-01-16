@@ -37,7 +37,7 @@ This category contains 4 packet(s).
 | `uuid` | `UUID` | No | - |
 | `username` | `String` | No | 16 |
 | `referralData` | `byte[]` | Yes | 4096 |
-| `referralSource` | `HostAddress` | Yes | - |
+| `referralSource` | [HostAddress](Version-2026.01.13-50e69c385-Data-Types#hostaddress) | Yes | - |
 
 **clientType** enum values:
 
@@ -87,7 +87,7 @@ This category contains 4 packet(s).
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
 | `id` | `int` | No | - |
-| `time` | `InstantData` | Yes | - |
+| `time` | [InstantData](Version-2026.01.13-50e69c385-Data-Types#instantdata) | Yes | - |
 | `lastPingValueRaw` | `int` | No | - |
 | `lastPingValueDirect` | `int` | No | - |
 | `lastPingValueTick` | `int` | No | - |
@@ -110,7 +110,7 @@ This category contains 4 packet(s).
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
 | `id` | `int` | No | - |
-| `time` | `InstantData` | Yes | - |
+| `time` | [InstantData](Version-2026.01.13-50e69c385-Data-Types#instantdata) | Yes | - |
 | `type` | [PongType](Version-2026.01.13-50e69c385-Enums#pongtype) | No | - |
 | `packetQueueSize` | `short` | No | - |
 

@@ -42,7 +42,7 @@ This category contains 15 packet(s).
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
 | `worldHeight` | `int` | No | - |
-| `requiredAssets` | `Asset[]` | Yes | 4096000 |
+| `requiredAssets` | [Asset](Version-2026.01.13-50e69c385-Data-Types#asset)[] | Yes | 4096000 |
 
 ---
 
@@ -94,7 +94,7 @@ This category contains 15 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `assets` | `Asset[]` | Yes | 4096000 |
+| `assets` | [Asset](Version-2026.01.13-50e69c385-Data-Types#asset)[] | Yes | 4096000 |
 
 ---
 
@@ -112,7 +112,7 @@ This category contains 15 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `asset` | `Asset` | No | - |
+| `asset` | [Asset](Version-2026.01.13-50e69c385-Data-Types#asset) | No | - |
 | `size` | `int` | No | - |
 
 ---
@@ -163,7 +163,7 @@ This category contains 15 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `asset` | `Asset[]` | Yes | 4096000 |
+| `asset` | [Asset](Version-2026.01.13-50e69c385-Data-Types#asset)[] | Yes | 4096000 |
 
 ---
 
@@ -261,7 +261,7 @@ This category contains 15 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `skin` | `PlayerSkin` | Yes | - |
+| `skin` | [PlayerSkin](Version-2026.01.13-50e69c385-Data-Types#playerskin) | Yes | - |
 
 ---
 

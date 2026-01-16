@@ -50,7 +50,7 @@ This category contains 5 packet(s).
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
 | `chainId` | `int` | No | - |
-| `forkedId` | `ForkedChainId` | Yes | - |
+| `forkedId` | [ForkedChainId](Version-2026.01.13-50e69c385-Data-Types#forkedchainid) | Yes | - |
 
 ---
 
@@ -71,12 +71,40 @@ This category contains 5 packet(s).
 |------|------|----------|------------|
 | `entityId` | `int` | No | - |
 | `chainId` | `int` | No | - |
-| `forkedId` | `ForkedChainId` | Yes | - |
+| `forkedId` | [ForkedChainId](Version-2026.01.13-50e69c385-Data-Types#forkedchainid) | Yes | - |
 | `operationIndex` | `int` | No | - |
 | `interactionId` | `int` | No | - |
 | `interactedItemId` | `String` | Yes | 4096000 |
-| `interactionType` | `InteractionType` | No | - |
+| `interactionType` | [InteractionType](Version-2026.01.13-50e69c385-Enums#interactiontype) | No | - |
 | `cancel` | `boolean` | No | - |
+
+**interactionType** enum values:
+
+- `0` = Primary
+- `1` = Secondary
+- `2` = Ability1
+- `3` = Ability2
+- `4` = Ability3
+- `5` = Use
+- `6` = Pick
+- `7` = Pickup
+- `8` = CollisionEnter
+- `9` = CollisionLeave
+- `10` = Collision
+- `11` = EntityStatEffect
+- `12` = SwapTo
+- `13` = SwapFrom
+- `14` = Death
+- `15` = Wielding
+- `16` = ProjectileSpawn
+- `17` = ProjectileHit
+- `18` = ProjectileMiss
+- `19` = ProjectileBounce
+- `20` = Held
+- `21` = HeldOffhand
+- `22` = Equipped
+- `23` = Dodge
+- `24` = GameModeSwap
 
 ---
 

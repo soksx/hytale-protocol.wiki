@@ -269,7 +269,7 @@ This category contains 28 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `blockPosition` | `BlockPosition` | Yes | - |
+| `blockPosition` | [BlockPosition](Version-2026.01.13-50e69c385-Data-Types#blockposition) | Yes | - |
 | `damage` | `float` | No | - |
 | `delta` | `float` | No | - |
 
@@ -311,7 +311,7 @@ This category contains 28 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `gameTime` | `InstantData` | Yes | - |
+| `gameTime` | [InstantData](Version-2026.01.13-50e69c385-Data-Types#instantdata) | Yes | - |
 
 ---
 
@@ -330,7 +330,7 @@ This category contains 28 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `gameTime` | `InstantData` | Yes | - |
+| `gameTime` | [InstantData](Version-2026.01.13-50e69c385-Data-Types#instantdata) | Yes | - |
 | `paused` | `boolean` | No | - |
 
 ---
@@ -418,10 +418,10 @@ This category contains 28 packet(s).
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
 | `particleSystemId` | `String` | Yes | 4096000 |
-| `position` | `Position` | Yes | - |
-| `rotation` | `Direction` | Yes | - |
+| `position` | [Position](Version-2026.01.13-50e69c385-Data-Types#position) | Yes | - |
+| `rotation` | [Direction](Version-2026.01.13-50e69c385-Data-Types#direction) | Yes | - |
 | `scale` | `float` | No | - |
-| `color` | `Color` | Yes | - |
+| `color` | [Color](Version-2026.01.13-50e69c385-Data-Types#color) | Yes | - |
 
 ---
 
@@ -441,8 +441,21 @@ This category contains 28 packet(s).
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
 | `blockId` | `int` | No | - |
-| `particleType` | `BlockParticleEvent` | No | - |
-| `position` | `Position` | Yes | - |
+| `particleType` | [BlockParticleEvent](Version-2026.01.13-50e69c385-Enums#blockparticleevent) | No | - |
+| `position` | [Position](Version-2026.01.13-50e69c385-Data-Types#position) | Yes | - |
+
+**particleType** enum values:
+
+- `0` = Walk
+- `1` = Run
+- `2` = Sprint
+- `3` = SoftLand
+- `4` = HardLand
+- `5` = MoveOut
+- `6` = Hit
+- `7` = Break
+- `8` = Build
+- `9` = Physics
 
 ---
 
@@ -461,9 +474,16 @@ This category contains 28 packet(s).
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
 | `soundEventIndex` | `int` | No | - |
-| `category` | `SoundCategory` | No | - |
+| `category` | [SoundCategory](Version-2026.01.13-50e69c385-Enums#soundcategory) | No | - |
 | `volumeModifier` | `float` | No | - |
 | `pitchModifier` | `float` | No | - |
+
+**category** enum values:
+
+- `0` = Music
+- `1` = Ambient
+- `2` = SFX
+- `3` = UI
 
 ---
 
@@ -483,10 +503,17 @@ This category contains 28 packet(s).
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
 | `soundEventIndex` | `int` | No | - |
-| `category` | `SoundCategory` | No | - |
-| `position` | `Position` | Yes | - |
+| `category` | [SoundCategory](Version-2026.01.13-50e69c385-Enums#soundcategory) | No | - |
+| `position` | [Position](Version-2026.01.13-50e69c385-Data-Types#position) | Yes | - |
 | `volumeModifier` | `float` | No | - |
 | `pitchModifier` | `float` | No | - |
+
+**category** enum values:
+
+- `0` = Music
+- `1` = Ambient
+- `2` = SFX
+- `3` = UI
 
 ---
 

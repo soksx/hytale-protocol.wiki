@@ -30,9 +30,15 @@ This category contains 4 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `clientCameraView` | `ClientCameraView` | No | - |
+| `clientCameraView` | [ClientCameraView](Version-2026.01.13-50e69c385-Enums#clientcameraview) | No | - |
 | `isLocked` | `boolean` | No | - |
-| `cameraSettings` | `ServerCameraSettings` | Yes | - |
+| `cameraSettings` | [ServerCameraSettings](Version-2026.01.13-50e69c385-Data-Types#servercamerasettings) | Yes | - |
+
+**clientCameraView** enum values:
+
+- `0` = FirstPerson
+- `1` = ThirdPerson
+- `2` = Custom
 
 ---
 
@@ -52,7 +58,13 @@ This category contains 4 packet(s).
 |------|------|----------|------------|
 | `cameraShakeId` | `int` | No | - |
 | `intensity` | `float` | No | - |
-| `mode` | `AccumulationMode` | No | - |
+| `mode` | [AccumulationMode](Version-2026.01.13-50e69c385-Enums#accumulationmode) | No | - |
+
+**mode** enum values:
+
+- `0` = Set
+- `1` = Sum
+- `2` = Average
 
 ---
 

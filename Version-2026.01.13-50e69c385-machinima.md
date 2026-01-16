@@ -50,7 +50,7 @@ This category contains 3 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `model` | `Model` | Yes | - |
+| `model` | [Model](Version-2026.01.13-50e69c385-Data-Types#model) | Yes | - |
 | `sceneName` | `String` | Yes | 4096000 |
 | `actorName` | `String` | Yes | 4096000 |
 

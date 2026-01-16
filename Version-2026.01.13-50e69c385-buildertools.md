@@ -104,7 +104,7 @@ This category contains 24 packet(s).
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
 | `entityId` | `int` | No | - |
-| `modelTransform` | `ModelTransform` | Yes | - |
+| `modelTransform` | [ModelTransform](Version-2026.01.13-50e69c385-Data-Types#modeltransform) | Yes | - |
 
 ---
 
@@ -146,8 +146,8 @@ This category contains 24 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `selectionMin` | `BlockPosition` | Yes | - |
-| `selectionMax` | `BlockPosition` | Yes | - |
+| `selectionMin` | [BlockPosition](Version-2026.01.13-50e69c385-Data-Types#blockposition) | Yes | - |
+| `selectionMax` | [BlockPosition](Version-2026.01.13-50e69c385-Data-Types#blockposition) | Yes | - |
 | `xNormal` | `int` | No | - |
 | `yNormal` | `int` | No | - |
 | `zNormal` | `int` | No | - |
@@ -171,13 +171,13 @@ This category contains 24 packet(s).
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
 | `transformationMatrix` | `float[]` | Yes | 4096000 |
-| `initialSelectionMin` | `BlockPosition` | Yes | - |
-| `initialSelectionMax` | `BlockPosition` | Yes | - |
-| `initialRotationOrigin` | `Vector3f` | Yes | - |
+| `initialSelectionMin` | [BlockPosition](Version-2026.01.13-50e69c385-Data-Types#blockposition) | Yes | - |
+| `initialSelectionMax` | [BlockPosition](Version-2026.01.13-50e69c385-Data-Types#blockposition) | Yes | - |
+| `initialRotationOrigin` | [Vector3f](Version-2026.01.13-50e69c385-Data-Types#vector3f) | Yes | - |
 | `cutOriginal` | `boolean` | No | - |
 | `applyTransformationToSelectionMinMax` | `boolean` | No | - |
 | `isExitingTransformMode` | `boolean` | No | - |
-| `initialPastePointForClipboardPaste` | `BlockPosition` | Yes | - |
+| `initialPastePointForClipboardPaste` | [BlockPosition](Version-2026.01.13-50e69c385-Data-Types#blockposition) | Yes | - |
 
 ---
 
@@ -341,7 +341,7 @@ This category contains 24 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `type` | `InteractionType` | No | - |
+| `type` | [InteractionType](Version-2026.01.13-50e69c385-Enums#interactiontype) | No | - |
 | `x` | `int` | No | - |
 | `y` | `int` | No | - |
 | `z` | `int` | No | - |
@@ -359,6 +359,34 @@ This category contains 24 packet(s).
 | `raycastDirectionX` | `float` | No | - |
 | `raycastDirectionY` | `float` | No | - |
 | `raycastDirectionZ` | `float` | No | - |
+
+**type** enum values:
+
+- `0` = Primary
+- `1` = Secondary
+- `2` = Ability1
+- `3` = Ability2
+- `4` = Ability3
+- `5` = Use
+- `6` = Pick
+- `7` = Pickup
+- `8` = CollisionEnter
+- `9` = CollisionLeave
+- `10` = Collision
+- `11` = EntityStatEffect
+- `12` = SwapTo
+- `13` = SwapFrom
+- `14` = Death
+- `15` = Wielding
+- `16` = ProjectileSpawn
+- `17` = ProjectileHit
+- `18` = ProjectileMiss
+- `19` = ProjectileBounce
+- `20` = Held
+- `21` = HeldOffhand
+- `22` = Equipped
+- `23` = Dodge
+- `24` = GameModeSwap
 
 ---
 
@@ -527,7 +555,7 @@ This category contains 24 packet(s).
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
 | `entityId` | `int` | No | - |
-| `light` | `ColorLight` | Yes | - |
+| `light` | [ColorLight](Version-2026.01.13-50e69c385-Data-Types#colorlight) | Yes | - |
 
 ---
 

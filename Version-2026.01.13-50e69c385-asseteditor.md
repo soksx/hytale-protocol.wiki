@@ -83,7 +83,7 @@ This category contains 56 packet(s).
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
 | `token` | `int` | No | - |
-| `message` | `FormattedMessage` | Yes | - |
+| `message` | [FormattedMessage](Version-2026.01.13-50e69c385-Data-Types#formattedmessage) | Yes | - |
 
 ---
 
@@ -103,7 +103,7 @@ This category contains 56 packet(s).
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
 | `token` | `int` | No | - |
-| `message` | `FormattedMessage` | Yes | - |
+| `message` | [FormattedMessage](Version-2026.01.13-50e69c385-Data-Types#formattedmessage) | Yes | - |
 
 ---
 
@@ -829,7 +829,7 @@ This category contains 56 packet(s).
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
 | `type` | [AssetEditorPopupNotificationType](Version-2026.01.13-50e69c385-Enums#asseteditorpopupnotificationtype) | No | - |
-| `message` | `FormattedMessage` | Yes | - |
+| `message` | [FormattedMessage](Version-2026.01.13-50e69c385-Data-Types#formattedmessage) | Yes | - |
 
 **type** enum values:
 
@@ -1114,7 +1114,7 @@ This category contains 56 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `gameTime` | `InstantData` | Yes | - |
+| `gameTime` | [InstantData](Version-2026.01.13-50e69c385-Data-Types#instantdata) | Yes | - |
 | `paused` | `boolean` | No | - |
 
 ---
@@ -1172,8 +1172,8 @@ This category contains 56 packet(s).
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
 | `assetPath` | [AssetPath](Version-2026.01.13-50e69c385-Data-Types#assetpath) | Yes | - |
-| `model` | `Model` | Yes | - |
-| `block` | `BlockType` | Yes | - |
+| `model` | [Model](Version-2026.01.13-50e69c385-Data-Types#model) | Yes | - |
+| `block` | [BlockType](Version-2026.01.13-50e69c385-Data-Types#blocktype) | Yes | - |
 | `camera` | [AssetEditorPreviewCameraSettings](Version-2026.01.13-50e69c385-Data-Types#asseteditorpreviewcamerasettings) | Yes | - |
 
 ---

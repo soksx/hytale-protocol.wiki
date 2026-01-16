@@ -50,7 +50,7 @@ This category contains 23 packet(s).
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
 | `type` | [ChatType](Version-2026.01.13-50e69c385-Enums#chattype) | No | - |
-| `message` | `FormattedMessage` | Yes | - |
+| `message` | [FormattedMessage](Version-2026.01.13-50e69c385-Data-Types#formattedmessage) | Yes | - |
 
 **type** enum values:
 
@@ -92,10 +92,10 @@ This category contains 23 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `message` | `FormattedMessage` | Yes | - |
-| `secondaryMessage` | `FormattedMessage` | Yes | - |
+| `message` | [FormattedMessage](Version-2026.01.13-50e69c385-Data-Types#formattedmessage) | Yes | - |
+| `secondaryMessage` | [FormattedMessage](Version-2026.01.13-50e69c385-Data-Types#formattedmessage) | Yes | - |
 | `icon` | `String` | Yes | 4096000 |
-| `item` | `ItemWithAllMetadata` | Yes | - |
+| `item` | [ItemWithAllMetadata](Version-2026.01.13-50e69c385-Data-Types#itemwithallmetadata) | Yes | - |
 | `style` | [NotificationStyle](Version-2026.01.13-50e69c385-Enums#notificationstyle) | No | - |
 
 **style** enum values:
@@ -122,8 +122,8 @@ This category contains 23 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `killer` | `FormattedMessage` | Yes | - |
-| `decedent` | `FormattedMessage` | Yes | - |
+| `killer` | [FormattedMessage](Version-2026.01.13-50e69c385-Data-Types#formattedmessage) | Yes | - |
+| `decedent` | [FormattedMessage](Version-2026.01.13-50e69c385-Data-Types#formattedmessage) | Yes | - |
 | `icon` | `String` | Yes | 4096000 |
 
 ---
@@ -148,8 +148,8 @@ This category contains 23 packet(s).
 | `duration` | `float` | No | - |
 | `icon` | `String` | Yes | 4096000 |
 | `isMajor` | `boolean` | No | - |
-| `primaryTitle` | `FormattedMessage` | Yes | - |
-| `secondaryTitle` | `FormattedMessage` | Yes | - |
+| `primaryTitle` | [FormattedMessage](Version-2026.01.13-50e69c385-Data-Types#formattedmessage) | Yes | - |
+| `secondaryTitle` | [FormattedMessage](Version-2026.01.13-50e69c385-Data-Types#formattedmessage) | Yes | - |
 
 ---
 

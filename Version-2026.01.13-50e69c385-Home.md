@@ -8,7 +8,8 @@ This documentation describes the network packets for version `2026.01.13-50e69c3
 |--------|-------|
 | Total Packets | 268 |
 | Categories | 17 |
-| Enum Types | 32 |
+| Enum Types | 136 |
+| Data Types | 314 |
 
 ## Categories
 
