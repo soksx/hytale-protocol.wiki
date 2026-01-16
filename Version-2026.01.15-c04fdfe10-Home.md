@@ -8,7 +8,8 @@ This documentation describes the network packets for version `2026.01.15-c04fdfe
 |--------|-------|
 | Total Packets | 268 |
 | Categories | 17 |
-| Enum Types | 32 |
+| Enum Types | 136 |
+| Data Types | 314 |
 
 ## Categories
 

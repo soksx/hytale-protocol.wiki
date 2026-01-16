@@ -56,7 +56,7 @@ This category contains 3 packet(s).
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
 | `access` | [Access](Version-2026.01.15-c04fdfe10-Enums#access) | No | - |
-| `hosts` | `HostAddress[]` | Yes | 4096000 |
+| `hosts` | [HostAddress](Version-2026.01.15-c04fdfe10-Data-Types#hostaddress)[] | Yes | 4096000 |
 
 **access** enum values:
 

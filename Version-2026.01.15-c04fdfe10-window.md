@@ -34,8 +34,8 @@ This category contains 5 packet(s).
 | `id` | `int` | No | - |
 | `windowType` | [WindowType](Version-2026.01.15-c04fdfe10-Enums#windowtype) | No | - |
 | `windowData` | `String` | Yes | 4096000 |
-| `inventory` | `InventorySection` | Yes | - |
-| `extraResources` | `ExtraResources` | Yes | - |
+| `inventory` | [InventorySection](Version-2026.01.15-c04fdfe10-Data-Types#inventorysection) | Yes | - |
+| `extraResources` | [ExtraResources](Version-2026.01.15-c04fdfe10-Data-Types#extraresources) | Yes | - |
 
 **windowType** enum values:
 
@@ -66,8 +66,8 @@ This category contains 5 packet(s).
 |------|------|----------|------------|
 | `id` | `int` | No | - |
 | `windowData` | `String` | Yes | 4096000 |
-| `inventory` | `InventorySection` | Yes | - |
-| `extraResources` | `ExtraResources` | Yes | - |
+| `inventory` | [InventorySection](Version-2026.01.15-c04fdfe10-Data-Types#inventorysection) | Yes | - |
+| `extraResources` | [ExtraResources](Version-2026.01.15-c04fdfe10-Data-Types#extraresources) | Yes | - |
 
 ---
 

@@ -52,7 +52,7 @@ This category contains 7 packet(s).
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
 | `removed` | `int[]` | Yes | 4096000 |
-| `updates` | `EntityUpdate[]` | Yes | 4096000 |
+| `updates` | [EntityUpdate](Version-2026.01.15-c04fdfe10-Data-Types#entityupdate)[] | Yes | 4096000 |
 
 ---
 
@@ -74,7 +74,15 @@ This category contains 7 packet(s).
 | `entityId` | `int` | No | - |
 | `itemAnimationsId` | `String` | Yes | 4096000 |
 | `animationId` | `String` | Yes | 4096000 |
-| `slot` | `AnimationSlot` | No | - |
+| `slot` | [AnimationSlot](Version-2026.01.15-c04fdfe10-Enums#animationslot) | No | - |
+
+**slot** enum values:
+
+- `0` = Movement
+- `1` = Status
+- `2` = Action
+- `3` = Face
+- `4` = Emote
 
 ---
 
@@ -96,8 +104,13 @@ This category contains 7 packet(s).
 | `x` | `float` | No | - |
 | `y` | `float` | No | - |
 | `z` | `float` | No | - |
-| `changeType` | `ChangeVelocityType` | No | - |
-| `config` | `VelocityConfig` | Yes | - |
+| `changeType` | [ChangeVelocityType](Version-2026.01.15-c04fdfe10-Enums#changevelocitytype) | No | - |
+| `config` | [VelocityConfig](Version-2026.01.15-c04fdfe10-Data-Types#velocityconfig) | Yes | - |
+
+**changeType** enum values:
+
+- `0` = Add
+- `1` = Set
 
 ---
 
@@ -116,11 +129,16 @@ This category contains 7 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `hitPosition` | `Position` | Yes | - |
+| `hitPosition` | [Position](Version-2026.01.15-c04fdfe10-Data-Types#position) | Yes | - |
 | `x` | `float` | No | - |
 | `y` | `float` | No | - |
 | `z` | `float` | No | - |
-| `changeType` | `ChangeVelocityType` | No | - |
+| `changeType` | [ChangeVelocityType](Version-2026.01.15-c04fdfe10-Enums#changevelocitytype) | No | - |
+
+**changeType** enum values:
+
+- `0` = Add
+- `1` = Set
 
 ---
 
@@ -140,7 +158,7 @@ This category contains 7 packet(s).
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
 | `entityId` | `int` | No | - |
-| `modelParticles` | `ModelParticle[]` | Yes | 4096000 |
+| `modelParticles` | [ModelParticle](Version-2026.01.15-c04fdfe10-Data-Types#modelparticle)[] | Yes | 4096000 |
 
 ---
 
@@ -159,9 +177,9 @@ This category contains 7 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `absolutePosition` | `Position` | Yes | - |
-| `bodyOrientation` | `Direction` | Yes | - |
-| `movementStates` | `MovementStates` | Yes | - |
+| `absolutePosition` | [Position](Version-2026.01.15-c04fdfe10-Data-Types#position) | Yes | - |
+| `bodyOrientation` | [Direction](Version-2026.01.15-c04fdfe10-Data-Types#direction) | Yes | - |
+| `movementStates` | [MovementStates](Version-2026.01.15-c04fdfe10-Data-Types#movementstates) | Yes | - |
 
 ---
 [Back to Home](Version-2026.01.15-c04fdfe10-Home)

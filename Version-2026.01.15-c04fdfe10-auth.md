@@ -187,7 +187,7 @@ This category contains 9 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `hostTo` | `HostAddress` | Yes | - |
+| `hostTo` | [HostAddress](Version-2026.01.15-c04fdfe10-Data-Types#hostaddress) | Yes | - |
 | `data` | `byte[]` | Yes | 4096 |
 
 ---

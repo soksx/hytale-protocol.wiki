@@ -63,7 +63,12 @@ This category contains 20 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `gameMode` | `GameMode` | No | - |
+| `gameMode` | [GameMode](Version-2026.01.15-c04fdfe10-Enums#gamemode) | No | - |
+
+**gameMode** enum values:
+
+- `0` = Adventure
+- `1` = Creative
 
 ---
 
@@ -82,7 +87,7 @@ This category contains 20 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `movementStates` | `SavedMovementStates` | Yes | - |
+| `movementStates` | [SavedMovementStates](Version-2026.01.15-c04fdfe10-Data-Types#savedmovementstates) | Yes | - |
 
 ---
 
@@ -194,16 +199,16 @@ This category contains 20 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `movementStates` | `MovementStates` | Yes | - |
-| `relativePosition` | `HalfFloatPosition` | Yes | - |
-| `absolutePosition` | `Position` | Yes | - |
-| `bodyOrientation` | `Direction` | Yes | - |
-| `lookOrientation` | `Direction` | Yes | - |
-| `teleportAck` | `TeleportAck` | Yes | - |
-| `wishMovement` | `Position` | Yes | - |
-| `velocity` | `Vector3d` | Yes | - |
+| `movementStates` | [MovementStates](Version-2026.01.15-c04fdfe10-Data-Types#movementstates) | Yes | - |
+| `relativePosition` | [HalfFloatPosition](Version-2026.01.15-c04fdfe10-Data-Types#halffloatposition) | Yes | - |
+| `absolutePosition` | [Position](Version-2026.01.15-c04fdfe10-Data-Types#position) | Yes | - |
+| `bodyOrientation` | [Direction](Version-2026.01.15-c04fdfe10-Data-Types#direction) | Yes | - |
+| `lookOrientation` | [Direction](Version-2026.01.15-c04fdfe10-Data-Types#direction) | Yes | - |
+| `teleportAck` | [TeleportAck](Version-2026.01.15-c04fdfe10-Data-Types#teleportack) | Yes | - |
+| `wishMovement` | [Position](Version-2026.01.15-c04fdfe10-Data-Types#position) | Yes | - |
+| `velocity` | [Vector3d](Version-2026.01.15-c04fdfe10-Data-Types#vector3d) | Yes | - |
 | `mountedTo` | `int` | No | - |
-| `riderMovementStates` | `MovementStates` | Yes | - |
+| `riderMovementStates` | [MovementStates](Version-2026.01.15-c04fdfe10-Data-Types#movementstates) | Yes | - |
 
 ---
 
@@ -223,7 +228,7 @@ This category contains 20 packet(s).
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
 | `teleportId` | `byte` | No | - |
-| `modelTransform` | `ModelTransform` | Yes | - |
+| `modelTransform` | [ModelTransform](Version-2026.01.15-c04fdfe10-Data-Types#modeltransform) | Yes | - |
 | `resetVelocity` | `boolean` | No | - |
 
 ---
@@ -243,7 +248,7 @@ This category contains 20 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `movementSettings` | `MovementSettings` | Yes | - |
+| `movementSettings` | [MovementSettings](Version-2026.01.15-c04fdfe10-Data-Types#movementsettings) | Yes | - |
 
 ---
 
@@ -265,10 +270,10 @@ This category contains 20 packet(s).
 | `clientTimestamp` | `long` | No | - |
 | `activeSlot` | `int` | No | - |
 | `itemInHandId` | `String` | Yes | 4096000 |
-| `screenPoint` | `Vector2f` | Yes | - |
-| `mouseButton` | `MouseButtonEvent` | Yes | - |
-| `mouseMotion` | `MouseMotionEvent` | Yes | - |
-| `worldInteraction` | `WorldInteraction` | Yes | - |
+| `screenPoint` | [Vector2f](Version-2026.01.15-c04fdfe10-Data-Types#vector2f) | Yes | - |
+| `mouseButton` | [MouseButtonEvent](Version-2026.01.15-c04fdfe10-Data-Types#mousebuttonevent) | Yes | - |
+| `mouseMotion` | [MouseMotionEvent](Version-2026.01.15-c04fdfe10-Data-Types#mousemotionevent) | Yes | - |
+| `worldInteraction` | [WorldInteraction](Version-2026.01.15-c04fdfe10-Data-Types#worldinteraction) | Yes | - |
 
 ---
 
@@ -287,9 +292,9 @@ This category contains 20 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `damageSourcePosition` | `Vector3d` | Yes | - |
+| `damageSourcePosition` | [Vector3d](Version-2026.01.15-c04fdfe10-Data-Types#vector3d) | Yes | - |
 | `damageAmount` | `float` | No | - |
-| `damageCause` | `DamageCause` | Yes | - |
+| `damageCause` | [DamageCause](Version-2026.01.15-c04fdfe10-Data-Types#damagecause) | Yes | - |
 
 ---
 
@@ -326,12 +331,20 @@ This category contains 20 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `shape` | `DebugShape` | No | - |
+| `shape` | [DebugShape](Version-2026.01.15-c04fdfe10-Enums#debugshape) | No | - |
 | `matrix` | `float[]` | Yes | 4096000 |
-| `color` | `Vector3f` | Yes | - |
+| `color` | [Vector3f](Version-2026.01.15-c04fdfe10-Data-Types#vector3f) | Yes | - |
 | `time` | `float` | No | - |
 | `fade` | `boolean` | No | - |
 | `frustumProjection` | `float[]` | Yes | 4096000 |
+
+**shape** enum values:
+
+- `0` = Sphere
+- `1` = Cylinder
+- `2` = Cone
+- `3` = Cube
+- `4` = Frustum
 
 ---
 
@@ -362,13 +375,38 @@ This category contains 20 packet(s).
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
 | `showEntityMarkers` | `boolean` | No | - |
-| `armorItemsPreferredPickupLocation` | `PickupLocation` | No | - |
-| `weaponAndToolItemsPreferredPickupLocation` | `PickupLocation` | No | - |
-| `usableItemsItemsPreferredPickupLocation` | `PickupLocation` | No | - |
-| `solidBlockItemsPreferredPickupLocation` | `PickupLocation` | No | - |
-| `miscItemsPreferredPickupLocation` | `PickupLocation` | No | - |
+| `armorItemsPreferredPickupLocation` | [PickupLocation](Version-2026.01.15-c04fdfe10-Enums#pickuplocation) | No | - |
+| `weaponAndToolItemsPreferredPickupLocation` | [PickupLocation](Version-2026.01.15-c04fdfe10-Enums#pickuplocation) | No | - |
+| `usableItemsItemsPreferredPickupLocation` | [PickupLocation](Version-2026.01.15-c04fdfe10-Enums#pickuplocation) | No | - |
+| `solidBlockItemsPreferredPickupLocation` | [PickupLocation](Version-2026.01.15-c04fdfe10-Enums#pickuplocation) | No | - |
+| `miscItemsPreferredPickupLocation` | [PickupLocation](Version-2026.01.15-c04fdfe10-Enums#pickuplocation) | No | - |
 | `allowNPCDetection` | `boolean` | No | - |
 | `respondToHit` | `boolean` | No | - |
+
+**armorItemsPreferredPickupLocation** enum values:
+
+- `0` = Hotbar
+- `1` = Storage
+
+**weaponAndToolItemsPreferredPickupLocation** enum values:
+
+- `0` = Hotbar
+- `1` = Storage
+
+**usableItemsItemsPreferredPickupLocation** enum values:
+
+- `0` = Hotbar
+- `1` = Storage
+
+**solidBlockItemsPreferredPickupLocation** enum values:
+
+- `0` = Hotbar
+- `1` = Storage
+
+**miscItemsPreferredPickupLocation** enum values:
+
+- `0` = Hotbar
+- `1` = Storage
 
 ---
 
@@ -387,8 +425,8 @@ This category contains 20 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `position` | `BlockPosition` | Yes | - |
-| `rotation` | `BlockRotation` | Yes | - |
+| `position` | [BlockPosition](Version-2026.01.15-c04fdfe10-Data-Types#blockposition) | Yes | - |
+| `rotation` | [BlockRotation](Version-2026.01.15-c04fdfe10-Data-Types#blockrotation) | Yes | - |
 | `placedBlockId` | `int` | No | - |
 
 ---

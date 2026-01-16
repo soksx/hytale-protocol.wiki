@@ -72,13 +72,19 @@ This category contains 46 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `type` | `UpdateType` | No | - |
+| `type` | [UpdateType](Version-2026.01.15-c04fdfe10-Enums#updatetype) | No | - |
 | `maxId` | `int` | No | - |
 | `blockTypes` | `Map<Integer, BlockType>` | Yes | - |
 | `updateBlockTextures` | `boolean` | No | - |
 | `updateModelTextures` | `boolean` | No | - |
 | `updateModels` | `boolean` | No | - |
 | `updateMapGeometry` | `boolean` | No | - |
+
+**type** enum values:
+
+- `0` = Init
+- `1` = AddOrUpdate
+- `2` = Remove
 
 ---
 
@@ -97,8 +103,14 @@ This category contains 46 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `type` | `UpdateType` | No | - |
+| `type` | [UpdateType](Version-2026.01.15-c04fdfe10-Enums#updatetype) | No | - |
 | `maxId` | `int` | No | - |
+
+**type** enum values:
+
+- `0` = Init
+- `1` = AddOrUpdate
+- `2` = Remove
 
 ---
 
@@ -117,9 +129,15 @@ This category contains 46 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `type` | `UpdateType` | No | - |
+| `type` | [UpdateType](Version-2026.01.15-c04fdfe10-Enums#updatetype) | No | - |
 | `maxId` | `int` | No | - |
 | `blockSoundSets` | `Map<Integer, BlockSoundSet>` | Yes | - |
+
+**type** enum values:
+
+- `0` = Init
+- `1` = AddOrUpdate
+- `2` = Remove
 
 ---
 
@@ -138,9 +156,15 @@ This category contains 46 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `type` | `UpdateType` | No | - |
+| `type` | [UpdateType](Version-2026.01.15-c04fdfe10-Enums#updatetype) | No | - |
 | `maxId` | `int` | No | - |
 | `itemSoundSets` | `Map<Integer, ItemSoundSet>` | Yes | - |
+
+**type** enum values:
+
+- `0` = Init
+- `1` = AddOrUpdate
+- `2` = Remove
 
 ---
 
@@ -159,8 +183,14 @@ This category contains 46 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `type` | `UpdateType` | No | - |
+| `type` | [UpdateType](Version-2026.01.15-c04fdfe10-Enums#updatetype) | No | - |
 | `blockParticleSets` | `Map<String, BlockParticleSet>` | Yes | - |
+
+**type** enum values:
+
+- `0` = Init
+- `1` = AddOrUpdate
+- `2` = Remove
 
 ---
 
@@ -179,8 +209,14 @@ This category contains 46 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `type` | `UpdateType` | No | - |
+| `type` | [UpdateType](Version-2026.01.15-c04fdfe10-Enums#updatetype) | No | - |
 | `blockBreakingDecals` | `Map<String, BlockBreakingDecal>` | Yes | - |
+
+**type** enum values:
+
+- `0` = Init
+- `1` = AddOrUpdate
+- `2` = Remove
 
 ---
 
@@ -199,8 +235,14 @@ This category contains 46 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `type` | `UpdateType` | No | - |
+| `type` | [UpdateType](Version-2026.01.15-c04fdfe10-Enums#updatetype) | No | - |
 | `blockSets` | `Map<String, BlockSet>` | Yes | - |
+
+**type** enum values:
+
+- `0` = Init
+- `1` = AddOrUpdate
+- `2` = Remove
 
 ---
 
@@ -219,9 +261,15 @@ This category contains 46 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `type` | `UpdateType` | No | - |
+| `type` | [UpdateType](Version-2026.01.15-c04fdfe10-Enums#updatetype) | No | - |
 | `maxId` | `int` | No | - |
 | `weathers` | `Map<Integer, Weather>` | Yes | - |
+
+**type** enum values:
+
+- `0` = Init
+- `1` = AddOrUpdate
+- `2` = Remove
 
 ---
 
@@ -240,8 +288,14 @@ This category contains 46 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `type` | `UpdateType` | No | - |
+| `type` | [UpdateType](Version-2026.01.15-c04fdfe10-Enums#updatetype) | No | - |
 | `trails` | `Map<String, Trail>` | Yes | - |
+
+**type** enum values:
+
+- `0` = Init
+- `1` = AddOrUpdate
+- `2` = Remove
 
 ---
 
@@ -260,9 +314,15 @@ This category contains 46 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `type` | `UpdateType` | No | - |
+| `type` | [UpdateType](Version-2026.01.15-c04fdfe10-Enums#updatetype) | No | - |
 | `particleSystems` | `Map<String, ParticleSystem>` | Yes | - |
 | `removedParticleSystems` | `String[]` | Yes | 4096000 |
+
+**type** enum values:
+
+- `0` = Init
+- `1` = AddOrUpdate
+- `2` = Remove
 
 ---
 
@@ -281,9 +341,15 @@ This category contains 46 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `type` | `UpdateType` | No | - |
+| `type` | [UpdateType](Version-2026.01.15-c04fdfe10-Enums#updatetype) | No | - |
 | `particleSpawners` | `Map<String, ParticleSpawner>` | Yes | - |
 | `removedParticleSpawners` | `String[]` | Yes | 4096000 |
+
+**type** enum values:
+
+- `0` = Init
+- `1` = AddOrUpdate
+- `2` = Remove
 
 ---
 
@@ -302,9 +368,15 @@ This category contains 46 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `type` | `UpdateType` | No | - |
+| `type` | [UpdateType](Version-2026.01.15-c04fdfe10-Enums#updatetype) | No | - |
 | `maxId` | `int` | No | - |
 | `entityEffects` | `Map<Integer, EntityEffect>` | Yes | - |
+
+**type** enum values:
+
+- `0` = Init
+- `1` = AddOrUpdate
+- `2` = Remove
 
 ---
 
@@ -323,8 +395,14 @@ This category contains 46 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `type` | `UpdateType` | No | - |
+| `type` | [UpdateType](Version-2026.01.15-c04fdfe10-Enums#updatetype) | No | - |
 | `itemPlayerAnimations` | `Map<String, ItemPlayerAnimations>` | Yes | - |
+
+**type** enum values:
+
+- `0` = Init
+- `1` = AddOrUpdate
+- `2` = Remove
 
 ---
 
@@ -343,9 +421,15 @@ This category contains 46 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `type` | `UpdateType` | No | - |
+| `type` | [UpdateType](Version-2026.01.15-c04fdfe10-Enums#updatetype) | No | - |
 | `maxId` | `int` | No | - |
 | `modelVFXs` | `Map<Integer, ModelVFX>` | Yes | - |
+
+**type** enum values:
+
+- `0` = Init
+- `1` = AddOrUpdate
+- `2` = Remove
 
 ---
 
@@ -364,11 +448,17 @@ This category contains 46 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `type` | `UpdateType` | No | - |
+| `type` | [UpdateType](Version-2026.01.15-c04fdfe10-Enums#updatetype) | No | - |
 | `items` | `Map<String, ItemBase>` | Yes | - |
 | `removedItems` | `String[]` | Yes | 4096000 |
 | `updateModels` | `boolean` | No | - |
 | `updateIcons` | `boolean` | No | - |
+
+**type** enum values:
+
+- `0` = Init
+- `1` = AddOrUpdate
+- `2` = Remove
 
 ---
 
@@ -387,9 +477,15 @@ This category contains 46 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `type` | `UpdateType` | No | - |
+| `type` | [UpdateType](Version-2026.01.15-c04fdfe10-Enums#updatetype) | No | - |
 | `maxId` | `int` | No | - |
 | `itemQualities` | `Map<Integer, ItemQuality>` | Yes | - |
+
+**type** enum values:
+
+- `0` = Init
+- `1` = AddOrUpdate
+- `2` = Remove
 
 ---
 
@@ -408,8 +504,14 @@ This category contains 46 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `type` | `UpdateType` | No | - |
-| `itemCategories` | `ItemCategory[]` | Yes | 4096000 |
+| `type` | [UpdateType](Version-2026.01.15-c04fdfe10-Enums#updatetype) | No | - |
+| `itemCategories` | [ItemCategory](Version-2026.01.15-c04fdfe10-Data-Types#itemcategory)[] | Yes | 4096000 |
+
+**type** enum values:
+
+- `0` = Init
+- `1` = AddOrUpdate
+- `2` = Remove
 
 ---
 
@@ -428,9 +530,15 @@ This category contains 46 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `type` | `UpdateType` | No | - |
+| `type` | [UpdateType](Version-2026.01.15-c04fdfe10-Enums#updatetype) | No | - |
 | `maxId` | `int` | No | - |
 | `itemReticleConfigs` | `Map<Integer, ItemReticleConfig>` | Yes | - |
+
+**type** enum values:
+
+- `0` = Init
+- `1` = AddOrUpdate
+- `2` = Remove
 
 ---
 
@@ -449,8 +557,14 @@ This category contains 46 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `type` | `UpdateType` | No | - |
-| `itemCategories` | `ItemCategory[]` | Yes | 4096000 |
+| `type` | [UpdateType](Version-2026.01.15-c04fdfe10-Enums#updatetype) | No | - |
+| `itemCategories` | [ItemCategory](Version-2026.01.15-c04fdfe10-Data-Types#itemcategory)[] | Yes | 4096000 |
+
+**type** enum values:
+
+- `0` = Init
+- `1` = AddOrUpdate
+- `2` = Remove
 
 ---
 
@@ -469,8 +583,14 @@ This category contains 46 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `type` | `UpdateType` | No | - |
+| `type` | [UpdateType](Version-2026.01.15-c04fdfe10-Enums#updatetype) | No | - |
 | `resourceTypes` | `Map<String, ResourceType>` | Yes | - |
+
+**type** enum values:
+
+- `0` = Init
+- `1` = AddOrUpdate
+- `2` = Remove
 
 ---
 
@@ -489,9 +609,15 @@ This category contains 46 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `type` | `UpdateType` | No | - |
+| `type` | [UpdateType](Version-2026.01.15-c04fdfe10-Enums#updatetype) | No | - |
 | `recipes` | `Map<String, CraftingRecipe>` | Yes | - |
 | `removedRecipes` | `String[]` | Yes | 4096000 |
+
+**type** enum values:
+
+- `0` = Init
+- `1` = AddOrUpdate
+- `2` = Remove
 
 ---
 
@@ -510,10 +636,16 @@ This category contains 46 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `type` | `UpdateType` | No | - |
+| `type` | [UpdateType](Version-2026.01.15-c04fdfe10-Enums#updatetype) | No | - |
 | `maxId` | `int` | No | - |
 | `environments` | `Map<Integer, WorldEnvironment>` | Yes | - |
 | `rebuildMapGeometry` | `boolean` | No | - |
+
+**type** enum values:
+
+- `0` = Init
+- `1` = AddOrUpdate
+- `2` = Remove
 
 ---
 
@@ -532,9 +664,15 @@ This category contains 46 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `type` | `UpdateType` | No | - |
+| `type` | [UpdateType](Version-2026.01.15-c04fdfe10-Enums#updatetype) | No | - |
 | `maxId` | `int` | No | - |
 | `ambienceFX` | `Map<Integer, AmbienceFX>` | Yes | - |
+
+**type** enum values:
+
+- `0` = Init
+- `1` = AddOrUpdate
+- `2` = Remove
 
 ---
 
@@ -553,9 +691,15 @@ This category contains 46 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `type` | `UpdateType` | No | - |
+| `type` | [UpdateType](Version-2026.01.15-c04fdfe10-Enums#updatetype) | No | - |
 | `maxId` | `int` | No | - |
 | `fluidFX` | `Map<Integer, FluidFX>` | Yes | - |
+
+**type** enum values:
+
+- `0` = Init
+- `1` = AddOrUpdate
+- `2` = Remove
 
 ---
 
@@ -574,8 +718,14 @@ This category contains 46 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `type` | `UpdateType` | No | - |
+| `type` | [UpdateType](Version-2026.01.15-c04fdfe10-Enums#updatetype) | No | - |
 | `translations` | `Map<String, String>` | Yes | - |
+
+**type** enum values:
+
+- `0` = Init
+- `1` = AddOrUpdate
+- `2` = Remove
 
 ---
 
@@ -594,9 +744,15 @@ This category contains 46 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `type` | `UpdateType` | No | - |
+| `type` | [UpdateType](Version-2026.01.15-c04fdfe10-Enums#updatetype) | No | - |
 | `maxId` | `int` | No | - |
 | `soundEvents` | `Map<Integer, SoundEvent>` | Yes | - |
+
+**type** enum values:
+
+- `0` = Init
+- `1` = AddOrUpdate
+- `2` = Remove
 
 ---
 
@@ -615,9 +771,15 @@ This category contains 46 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `type` | `UpdateType` | No | - |
+| `type` | [UpdateType](Version-2026.01.15-c04fdfe10-Enums#updatetype) | No | - |
 | `maxId` | `int` | No | - |
 | `interactions` | `Map<Integer, Interaction>` | Yes | - |
+
+**type** enum values:
+
+- `0` = Init
+- `1` = AddOrUpdate
+- `2` = Remove
 
 ---
 
@@ -636,9 +798,15 @@ This category contains 46 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `type` | `UpdateType` | No | - |
+| `type` | [UpdateType](Version-2026.01.15-c04fdfe10-Enums#updatetype) | No | - |
 | `maxId` | `int` | No | - |
 | `interactions` | `Map<Integer, RootInteraction>` | Yes | - |
+
+**type** enum values:
+
+- `0` = Init
+- `1` = AddOrUpdate
+- `2` = Remove
 
 ---
 
@@ -657,8 +825,14 @@ This category contains 46 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `type` | `UpdateType` | No | - |
+| `type` | [UpdateType](Version-2026.01.15-c04fdfe10-Enums#updatetype) | No | - |
 | `interactions` | `Map<InteractionType, Integer>` | Yes | - |
+
+**type** enum values:
+
+- `0` = Init
+- `1` = AddOrUpdate
+- `2` = Remove
 
 ---
 
@@ -677,7 +851,7 @@ This category contains 46 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `objective` | `Objective` | Yes | - |
+| `objective` | [Objective](Version-2026.01.15-c04fdfe10-Data-Types#objective) | Yes | - |
 
 ---
 
@@ -716,7 +890,7 @@ This category contains 46 packet(s).
 |------|------|----------|------------|
 | `objectiveUuid` | `UUID` | No | - |
 | `taskIndex` | `int` | No | - |
-| `task` | `ObjectiveTask` | Yes | - |
+| `task` | [ObjectiveTask](Version-2026.01.15-c04fdfe10-Data-Types#objectivetask) | Yes | - |
 
 ---
 
@@ -735,9 +909,15 @@ This category contains 46 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `type` | `UpdateType` | No | - |
+| `type` | [UpdateType](Version-2026.01.15-c04fdfe10-Enums#updatetype) | No | - |
 | `maxId` | `int` | No | - |
 | `types` | `Map<Integer, EntityStatType>` | Yes | - |
+
+**type** enum values:
+
+- `0` = Init
+- `1` = AddOrUpdate
+- `2` = Remove
 
 ---
 
@@ -756,9 +936,15 @@ This category contains 46 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `type` | `UpdateType` | No | - |
+| `type` | [UpdateType](Version-2026.01.15-c04fdfe10-Enums#updatetype) | No | - |
 | `maxId` | `int` | No | - |
 | `components` | `Map<Integer, EntityUIComponent>` | Yes | - |
+
+**type** enum values:
+
+- `0` = Init
+- `1` = AddOrUpdate
+- `2` = Remove
 
 ---
 
@@ -777,9 +963,15 @@ This category contains 46 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `type` | `UpdateType` | No | - |
+| `type` | [UpdateType](Version-2026.01.15-c04fdfe10-Enums#updatetype) | No | - |
 | `maxId` | `int` | No | - |
 | `hitboxCollisionConfigs` | `Map<Integer, HitboxCollisionConfig>` | Yes | - |
+
+**type** enum values:
+
+- `0` = Init
+- `1` = AddOrUpdate
+- `2` = Remove
 
 ---
 
@@ -798,9 +990,15 @@ This category contains 46 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `type` | `UpdateType` | No | - |
+| `type` | [UpdateType](Version-2026.01.15-c04fdfe10-Enums#updatetype) | No | - |
 | `maxId` | `int` | No | - |
 | `repulsionConfigs` | `Map<Integer, RepulsionConfig>` | Yes | - |
+
+**type** enum values:
+
+- `0` = Init
+- `1` = AddOrUpdate
+- `2` = Remove
 
 ---
 
@@ -819,8 +1017,14 @@ This category contains 46 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `type` | `UpdateType` | No | - |
+| `type` | [UpdateType](Version-2026.01.15-c04fdfe10-Enums#updatetype) | No | - |
 | `profiles` | `Map<MovementType, ViewBobbing>` | Yes | - |
+
+**type** enum values:
+
+- `0` = Init
+- `1` = AddOrUpdate
+- `2` = Remove
 
 ---
 
@@ -839,8 +1043,14 @@ This category contains 46 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `type` | `UpdateType` | No | - |
+| `type` | [UpdateType](Version-2026.01.15-c04fdfe10-Enums#updatetype) | No | - |
 | `profiles` | `Map<Integer, CameraShake>` | Yes | - |
+
+**type** enum values:
+
+- `0` = Init
+- `1` = AddOrUpdate
+- `2` = Remove
 
 ---
 
@@ -859,8 +1069,14 @@ This category contains 46 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `type` | `UpdateType` | No | - |
+| `type` | [UpdateType](Version-2026.01.15-c04fdfe10-Enums#updatetype) | No | - |
 | `groups` | `Map<String, BlockGroup>` | Yes | - |
+
+**type** enum values:
+
+- `0` = Init
+- `1` = AddOrUpdate
+- `2` = Remove
 
 ---
 
@@ -879,9 +1095,15 @@ This category contains 46 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `type` | `UpdateType` | No | - |
+| `type` | [UpdateType](Version-2026.01.15-c04fdfe10-Enums#updatetype) | No | - |
 | `maxId` | `int` | No | - |
 | `soundSets` | `Map<Integer, SoundSet>` | Yes | - |
+
+**type** enum values:
+
+- `0` = Init
+- `1` = AddOrUpdate
+- `2` = Remove
 
 ---
 
@@ -900,9 +1122,15 @@ This category contains 46 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `type` | `UpdateType` | No | - |
+| `type` | [UpdateType](Version-2026.01.15-c04fdfe10-Enums#updatetype) | No | - |
 | `maxId` | `int` | No | - |
 | `categories` | `Map<Integer, AudioCategory>` | Yes | - |
+
+**type** enum values:
+
+- `0` = Init
+- `1` = AddOrUpdate
+- `2` = Remove
 
 ---
 
@@ -921,9 +1149,15 @@ This category contains 46 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `type` | `UpdateType` | No | - |
+| `type` | [UpdateType](Version-2026.01.15-c04fdfe10-Enums#updatetype) | No | - |
 | `maxId` | `int` | No | - |
 | `effects` | `Map<Integer, ReverbEffect>` | Yes | - |
+
+**type** enum values:
+
+- `0` = Init
+- `1` = AddOrUpdate
+- `2` = Remove
 
 ---
 
@@ -942,9 +1176,15 @@ This category contains 46 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `type` | `UpdateType` | No | - |
+| `type` | [UpdateType](Version-2026.01.15-c04fdfe10-Enums#updatetype) | No | - |
 | `maxId` | `int` | No | - |
 | `effects` | `Map<Integer, EqualizerEffect>` | Yes | - |
+
+**type** enum values:
+
+- `0` = Init
+- `1` = AddOrUpdate
+- `2` = Remove
 
 ---
 
@@ -963,9 +1203,15 @@ This category contains 46 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `type` | `UpdateType` | No | - |
+| `type` | [UpdateType](Version-2026.01.15-c04fdfe10-Enums#updatetype) | No | - |
 | `maxId` | `int` | No | - |
 | `fluids` | `Map<Integer, Fluid>` | Yes | - |
+
+**type** enum values:
+
+- `0` = Init
+- `1` = AddOrUpdate
+- `2` = Remove
 
 ---
 
@@ -984,9 +1230,15 @@ This category contains 46 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `type` | `UpdateType` | No | - |
+| `type` | [UpdateType](Version-2026.01.15-c04fdfe10-Enums#updatetype) | No | - |
 | `maxId` | `int` | No | - |
 | `patterns` | `Map<Integer, TagPattern>` | Yes | - |
+
+**type** enum values:
+
+- `0` = Init
+- `1` = AddOrUpdate
+- `2` = Remove
 
 ---
 
@@ -1005,9 +1257,15 @@ This category contains 46 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `type` | `UpdateType` | No | - |
+| `type` | [UpdateType](Version-2026.01.15-c04fdfe10-Enums#updatetype) | No | - |
 | `configs` | `Map<String, ProjectileConfig>` | Yes | - |
 | `removedConfigs` | `String[]` | Yes | 4096000 |
+
+**type** enum values:
+
+- `0` = Init
+- `1` = AddOrUpdate
+- `2` = Remove
 
 ---
 [Back to Home](Version-2026.01.15-c04fdfe10-Home)

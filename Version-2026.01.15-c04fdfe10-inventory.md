@@ -36,14 +36,20 @@ This category contains 10 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `storage` | `InventorySection` | Yes | - |
-| `armor` | `InventorySection` | Yes | - |
-| `hotbar` | `InventorySection` | Yes | - |
-| `utility` | `InventorySection` | Yes | - |
-| `builderMaterial` | `InventorySection` | Yes | - |
-| `tools` | `InventorySection` | Yes | - |
-| `backpack` | `InventorySection` | Yes | - |
-| `sortType` | `SortType` | No | - |
+| `storage` | [InventorySection](Version-2026.01.15-c04fdfe10-Data-Types#inventorysection) | Yes | - |
+| `armor` | [InventorySection](Version-2026.01.15-c04fdfe10-Data-Types#inventorysection) | Yes | - |
+| `hotbar` | [InventorySection](Version-2026.01.15-c04fdfe10-Data-Types#inventorysection) | Yes | - |
+| `utility` | [InventorySection](Version-2026.01.15-c04fdfe10-Data-Types#inventorysection) | Yes | - |
+| `builderMaterial` | [InventorySection](Version-2026.01.15-c04fdfe10-Data-Types#inventorysection) | Yes | - |
+| `tools` | [InventorySection](Version-2026.01.15-c04fdfe10-Data-Types#inventorysection) | Yes | - |
+| `backpack` | [InventorySection](Version-2026.01.15-c04fdfe10-Data-Types#inventorysection) | Yes | - |
+| `sortType` | [SortType](Version-2026.01.15-c04fdfe10-Enums#sorttype) | No | - |
+
+**sortType** enum values:
+
+- `0` = Name
+- `1` = Type
+- `2` = Rarity
 
 ---
 
@@ -63,7 +69,7 @@ This category contains 10 packet(s).
 |------|------|----------|------------|
 | `inventorySectionId` | `int` | No | - |
 | `slotId` | `int` | No | - |
-| `item` | `ItemQuantity` | No | - |
+| `item` | [ItemQuantity](Version-2026.01.15-c04fdfe10-Data-Types#itemquantity) | No | - |
 | `override` | `boolean` | No | - |
 
 ---
@@ -82,7 +88,7 @@ This category contains 10 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `item` | `ItemQuantity` | No | - |
+| `item` | [ItemQuantity](Version-2026.01.15-c04fdfe10-Data-Types#itemquantity) | No | - |
 
 ---
 
@@ -100,8 +106,14 @@ This category contains 10 packet(s).
 
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
-| `item` | `ItemQuantity` | No | - |
-| `moveType` | `SmartMoveType` | No | - |
+| `item` | [ItemQuantity](Version-2026.01.15-c04fdfe10-Data-Types#itemquantity) | No | - |
+| `moveType` | [SmartMoveType](Version-2026.01.15-c04fdfe10-Enums#smartmovetype) | No | - |
+
+**moveType** enum values:
+
+- `0` = EquipOrMergeStack
+- `1` = PutInHotbarOrWindow
+- `2` = PutInHotbarOrBackpack
 
 ---
 
@@ -164,7 +176,13 @@ This category contains 10 packet(s).
 | `fromSectionId` | `int` | No | - |
 | `fromSlotId` | `int` | No | - |
 | `quantity` | `int` | No | - |
-| `moveType` | `SmartMoveType` | No | - |
+| `moveType` | [SmartMoveType](Version-2026.01.15-c04fdfe10-Enums#smartmovetype) | No | - |
+
+**moveType** enum values:
+
+- `0` = EquipOrMergeStack
+- `1` = PutInHotbarOrWindow
+- `2` = PutInHotbarOrBackpack
 
 ---
 
@@ -221,8 +239,15 @@ This category contains 10 packet(s).
 | Name | Type | Nullable | Max Length |
 |------|------|----------|------------|
 | `inventorySectionId` | `int` | No | - |
-| `inventoryActionType` | `InventoryActionType` | No | - |
+| `inventoryActionType` | [InventoryActionType](Version-2026.01.15-c04fdfe10-Enums#inventoryactiontype) | No | - |
 | `actionData` | `byte` | No | - |
+
+**inventoryActionType** enum values:
+
+- `0` = TakeAll
+- `1` = PutAll
+- `2` = QuickStack
+- `3` = Sort
 
 ---
 [Back to Home](Version-2026.01.15-c04fdfe10-Home)
